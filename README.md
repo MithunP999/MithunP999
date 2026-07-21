@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+Im Mithun, a QA based off India.
+
+I design and build whatever I can test.
+
+If a similar bug exists, chances are I'll build the product and check it.
+
+My main tech stack is Java, Typescript, Python, Selenium with Cucumber BDD so that corresponds to tools also like Playwright, Jmeter, IntellijIDE.etc
+
+I have got a bunch of pinned projects which will be made public soon so please be patient.
+
 <!--
 **MithunP999/MithunP999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
